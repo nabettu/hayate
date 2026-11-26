@@ -829,6 +829,12 @@
       "comment" : "Privacy - Location When In Use Usage Description",
       "extractionState" : "manual",
       "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メモを入力した場所を、位置情報の送信をオンにした送り先へ送るために使います。"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
